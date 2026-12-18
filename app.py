@@ -67,7 +67,7 @@ API_PORT = int(os.environ.get("PORT", 25573))
 
 # Fixed Bio & Guest Prefix (pre-configured, applied automatically to all bots)
 FIXED_BIO_PREFIX = os.environ.get("FIXED_BIO_PREFIX", "@XIRUSMODZ").strip()
-FIXED_GUEST_PREFIX = os.environ.get("FIXED_GUEST_PREFIX", "xɪʀᴜꜱ¹⁸ᴍᴏᴅᴢ⁸").strip() or "xɪʀᴜꜱ¹⁸ᴍᴏᴅᴢ⁸"
+FIXED_GUEST_PREFIX = os.environ.get("FIXED_GUEST_PREFIX", "xɪʀᴜꜱ").strip() or "xɪʀᴜꜱ"
 
 # Strict 1 active target at a time; all others wait in FIFO queue
 MAX_CONCURRENT_TARGETS = 1
